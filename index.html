@@ -32,7 +32,7 @@
 // Island data — minimal: labels + status only, no details.
 const TASKS = [
  // CozyWoodLab zone (top-left)
- {short:"Blog Cozy", tag:"daily", st:"idle", color:"#e07a5f", x:78, y:66, wx:96, wy:92,
+ {short:"Blog Cozy", tag:"daily", st:"live", color:"#e07a5f", x:78, y:66, wx:96, wy:92,
   },
  {short:"Clip FB+Pin", tag:"daily", st:"wait", color:"#f2cc8f", x:128, y:58, wx:140, wy:88,
   },
@@ -74,7 +74,7 @@ const TASKS = [
   },
  {short:"Blog CNS", st:"done", color:"#b5838d", x:392, y:88, wx:404, wy:106,
   },
- {short:"Pin FB", st:"live", color:"#f15bb5", x:440, y:84, wx:452, wy:106,
+ {short:"Pin FB", st:"idle", color:"#f15bb5", x:440, y:84, wx:452, wy:106,
   },
  {short:"Homepage CNS", st:"wait", color:"#d4a373", x:344, y:86, wx:356, wy:104,
   },
@@ -95,7 +95,7 @@ const TASKS = [
   },
  {short:"Ảnh Spry Warm", st:"idle", color:"#ffb703", x:434, y:214, wx:428, wy:196,
   },
- {short:"CS Lynseriess", tag:"daily", st:"wait", color:"#3a86ff", x:452, y:176, wx:458, wy:196,
+ {short:"CS Lynseriess", tag:"daily", st:"idle", color:"#3a86ff", x:452, y:176, wx:458, wy:196,
   },
  {short:"Team Lynseriess", st:"idle", color:"#ff6b6b", x:440, y:192, wx:448, wy:180,
   },
@@ -104,7 +104,7 @@ const TASKS = [
  {short:"Contact Us", st:"wait", color:"#f72585", x:414, y:158, wx:420, wy:176,
   },
  // Misc / center
- {short:"Đảo Task", tag:"daily", st:"idle", color:"#118ab2", x:292, y:140, wx:278, wy:154,
+ {short:"Đảo Task", tag:"daily", st:"live", color:"#118ab2", x:292, y:140, wx:278, wy:154,
   },
  {short:"GTA 6 Pin", st:"done", color:"#ff6d00", x:256, y:96, wx:264, wy:112,
   },
@@ -125,7 +125,7 @@ const TASKS = [
   },
  {short:"Team Nail", st:"wait", color:"#ff70a6", x:238, y:150, wx:248, wy:168,
   },
- {short:"Stripe Dispute", st:"live", color:"#e63946", x:470, y:100, wx:474, wy:120,
+ {short:"Stripe Dispute", st:"wait", color:"#e63946", x:470, y:100, wx:474, wy:120,
   },
  {short:"Portfolio", st:"wait", color:"#4361ee", x:150, y:244, wx:150, wy:244,
   },
@@ -141,11 +141,13 @@ const TASKS = [
   },
  {short:"Đính chính CS", st:"wait", color:"#00b4d8", x:262, y:168, wx:254, wy:180,
   },
- {short:"Car Metal Sign", tag:"new", st:"wait", color:"#3f37c9", x:376, y:152, wx:384, wy:170,
+ {short:"Car Metal Sign", st:"wait", color:"#3f37c9", x:376, y:152, wx:384, wy:170,
   },
- {short:"Blog CNS Daily", tag:"new", st:"wait", color:"#9d4edd", x:392, y:140, wx:400, wy:158,
+ {short:"Blog CNS Daily", tag:"new", st:"live", color:"#9d4edd", x:392, y:140, wx:400, wy:158,
   },
  {short:"Biển Nhôm", tag:"new", st:"live", color:"#ffbe0b", x:340, y:132, wx:352, wy:148,
+  },
+ {short:"Demo Sport Lyn", tag:"new", st:"live", color:"#f77f00", x:310, y:204, wx:322, wy:188,
   },
 ];
 const CHATTER = {live:["ping!","có tin mới!","đang làm nè!"], wait:["chờ bạn đó!","duyệt giúp mình?","mình sẵn sàng rồi!"], idle:["thong thả thôi…","chờ việc tiếp…"], done:["xong rồi ✓","ngủ ngon…"]};
