@@ -34,7 +34,7 @@ const TASKS = [
  // CozyWoodLab zone (top-left)
  {short:"Blog Cozy", tag:"daily", st:"idle", color:"#e07a5f", x:78, y:66, wx:96, wy:92,
   },
- {short:"Clip FB+Pin", tag:"daily", st:"wait", color:"#f2cc8f", x:128, y:58, wx:140, wy:88,
+ {short:"Clip FB+Pin", tag:"daily", st:"idle", color:"#f2cc8f", x:128, y:58, wx:140, wy:88,
   },
  {short:"Pin Tree Shelf", tag:"daily", st:"done", color:"#81b29a", x:176, y:70, wx:188, wy:96,
   },
@@ -52,7 +52,7 @@ const TASKS = [
   },
  {short:"IG Dashboard", st:"done", color:"#8ecae6", x:100, y:92, wx:112, wy:110,
   },
- {short:"Pixel Cozy", tag:"new", st:"wait", color:"#457b9d", x:164, y:174, wx:176, wy:188,
+ {short:"Pixel Cozy", tag:"new", st:"idle", color:"#457b9d", x:164, y:174, wx:176, wy:188,
   },
  // Watch zone (bottom-left, by the pond/clock)
  {short:"Giá 12 Coin", tag:"daily", st:"live", color:"#ffd166", x:66, y:178, wx:84, wy:168,
@@ -151,9 +151,13 @@ const TASKS = [
   },
  {short:"Demo Sport Lyn", st:"idle", color:"#f77f00", x:310, y:204, wx:322, wy:188,
   },
- {short:"TikTok Shop", tag:"new", st:"live", color:"#00a896", x:308, y:86, wx:318, wy:102,
+ {short:"TikTok Shop", st:"live", color:"#00a896", x:308, y:86, wx:318, wy:102,
   },
- {short:"TobyFlow", tag:"new", st:"live", color:"#e5383b", x:212, y:162, wx:222, wy:176,
+ {short:"TobyFlow", st:"live", color:"#e5383b", x:212, y:162, wx:222, wy:176,
+  },
+ {short:"Check Pixel", tag:"new", st:"live", color:"#1d3557", x:196, y:148, wx:188, wy:162,
+  },
+ {short:"Icon Cozy", tag:"new", st:"live", color:"#2a9d8f", x:212, y:88, wx:222, wy:104,
   },
 ];
 const CHATTER = {live:["ping!","có tin mới!","đang làm nè!"], wait:["chờ bạn đó!","duyệt giúp mình?","mình sẵn sàng rồi!"], idle:["thong thả thôi…","chờ việc tiếp…"], done:["xong rồi ✓","ngủ ngon…"]};
